@@ -19,7 +19,7 @@ Given an unsorted integer array  `nums` . Return the  *smallest positive integer
 
 You must implement an algorithm that runs in  `O(n)`  time and uses  `O(1)`  auxiliary space.
 
-OriginalJava **Example 1:**
+**Example 1:**
 
 ```
 Input: nums = [1,2,0]
