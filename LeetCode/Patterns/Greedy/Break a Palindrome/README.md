@@ -1,6 +1,6 @@
 # 📝 Break a Palindrome (LeetCode)
 
-🔗 [Problem Link](https://leetcode.com/problems/break-a-palindrome/)
+🔗 [Problem Link](https://leetcode.com/problems/break-a-palindrome/editorial/?source=submission-noac)
 
 ![Difficulty](https://img.shields.io/badge/Difficulty-Medium-orange) ![Language](https://img.shields.io/badge/Language-Java-blue)
 
