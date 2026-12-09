@@ -10,6 +10,7 @@ class Solution {
                 if(prev >= left) {
                     left = prev+1;
                 }
+                map.put(s.charAt(right), right);
             } else {
                 map.put(s.charAt(right), right);
             }
