@@ -1,9 +1,10 @@
 class Solution {
     public String breakPalindrome(String palindrome) {
         int n = palindrome.length();
-        if(n == 1 || ) {
+        if(n == 1 || n == 0) {
             return "";
         }
+        //
         StringBuilder sb = new StringBuilder(palindrome);
         for(int i=0;i<n/2;i++) {
             if(sb.charAt(i) != 'a') {
