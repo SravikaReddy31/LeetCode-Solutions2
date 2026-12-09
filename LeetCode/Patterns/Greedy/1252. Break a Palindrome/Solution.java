@@ -1,6 +1,6 @@
 class Solution {
-    public String breakPalindrome(String palindrome) {
-        int n = palindrome.length();
+    public String breakPalindrome(String s) {
+        int n = s.length();
         if(n == 1 || n == 0) {
             return "";
         }
