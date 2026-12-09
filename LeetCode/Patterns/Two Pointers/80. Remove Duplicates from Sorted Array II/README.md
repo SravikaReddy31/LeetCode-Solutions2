@@ -42,7 +42,7 @@ for (int i = 0; i < k; i++) {
 
 If all assertions pass, then your solution will be  **accepted** .
 
-OriginalJava **Example 1:**
+**Example 1:**
 
 ```
 Input: nums = [1,1,1,2,2,3]
