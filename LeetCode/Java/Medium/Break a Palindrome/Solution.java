@@ -10,6 +10,7 @@ class Solution {
                 sb.setCharAt(i, 'a');
                 return sb.toString();
             }
+            
         }
         return sb.toString();
     }
