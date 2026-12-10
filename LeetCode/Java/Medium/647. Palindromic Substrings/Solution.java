@@ -1,10 +1,8 @@
 class Solution {
      int expand (String s, int i, int j) {
         int count = 0;
-        while(i>=0 && j<s.length()) {
-            if(s.charAt(i) == s.charAt(j)) {
-                count++;
-            }
+        while(i>=0 && j<s.length() && s.charAt(i) == s.charAt(j)) {
+            count++;
             i--;j++;
         }
         return count;
