@@ -181,7 +181,7 @@ Track your progress on the Curated 100hrs DSA core interview preparation list.
 - [ ] Reverse Prefix of Word
 - [x] [Reverse Words in a String](./Java/Medium/151. Reverse Words in a String/)
 - [x] [Length of Last Word](./Java/Easy/Length of Last Word/)
-- [x] [Reverse Words in a String III](./Java/Easy/Reverse Words in a String III/)
+- [x] [Reverse Words in a String III](./Java/Easy/557. Reverse Words in a String III/)
 - [ ] Sorting the Sentence
 - [ ] Faulty Keyboard
 - [ ] License Key Formatting
