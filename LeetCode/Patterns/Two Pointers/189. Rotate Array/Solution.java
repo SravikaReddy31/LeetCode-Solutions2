@@ -11,8 +11,8 @@ class Solution {
     public void rotate(int[] arr, int k) {
         int n = arr.length;
         k = k % n;
-        reverse(arr, 0, n-1);
-        reverse(arr, 0, k-1);
-        reverse(arr, k, n-1);
+        reverse(arr, 0, n-1); // entire array
+        reverse(arr, 0, k-1); //k elements
+        reverse(arr, k, n-1); // k to remaining elements
     }
 }
