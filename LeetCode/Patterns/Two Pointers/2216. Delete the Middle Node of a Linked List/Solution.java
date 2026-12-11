@@ -10,8 +10,11 @@
  */
 class Solution {
     public ListNode deleteMiddle(ListNode head) {
-        if(head == null || head.next == null) {
+        if(head == null) {
             return head;
+        }
+        if(head.next == null) {
+            return head.next;
         }
         int count = 0;
         ListNode temp = head;
