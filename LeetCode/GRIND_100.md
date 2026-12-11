@@ -3,7 +3,7 @@
 Track your progress on the Grind 100 coding interview preparation list.
 
 ## Progress
-- **Completed:** 10 / 100 (10.0%)
+- **Completed:** 11 / 100 (11.0%)
 
 ---
 
@@ -47,7 +47,7 @@ Track your progress on the Grind 100 coding interview preparation list.
 - [ ] Linked List Cycle
 - [ ] Linked List Cycle II
 - [ ] Merge Two Sorted Lists
-- [ ] Remove Nth Node From End of List
+- [x] [Remove Nth Node From End of List](./Java/Medium/Remove Nth Node From End of List/)
 - [ ] Intersection of Two Linked Lists
 - [ ] Add Two Numbers
 - [ ] Copy List with Random Pointer
