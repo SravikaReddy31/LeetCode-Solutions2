@@ -10,7 +10,20 @@
  */
 class Solution {
     public ListNode deleteMiddle(ListNode head) {
-        if(head == null) {
+        if(head == null || head.next == null) {
+            return null;
+        }
+        ListNode prev = null;
+        ListNode slow = head;
+        ListNode fast = head;
+        while(fast != null && fast.next != null) {
+            prev = slow;
+            slow = slow.next;
+            fast = fast.next.next;
+        }
+        prev.next = slow.next;
+        return head;
+        /* if(head == null) {
             return head;
         }
         if(head.next == null) {
@@ -27,6 +40,6 @@ class Solution {
             temp = temp.next;
         }
         temp.next = temp.next.next;
-        return head;
+        return head; */
     }
 }
