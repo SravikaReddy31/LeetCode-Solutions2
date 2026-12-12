@@ -23,7 +23,7 @@ class Solution {
                 st.pop();
             }
             if(st.isEmpty()) {
-                ans[idx] = arr.length;
+                ans[idx] = a;
             } else {
                 ans[idx] = st.peek();
             }
