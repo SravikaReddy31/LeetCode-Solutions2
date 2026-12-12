@@ -65,7 +65,7 @@ Track your progress on the Striver's SDE Sheet top interview problems.
 - [ ] Valid Parentheses
 - [ ] Next Greater Element I
 - [ ] Next Greater Element II
-- [x] [Largest Rectangle in Histogram](./Java/Hard/Largest Rectangle in Histogram/)
+- [x] [Largest Rectangle in Histogram](./Java/Hard/84. Largest Rectangle in Histogram/)
 - [ ] Sliding Window Maximum
 - [ ] Min Stack
 - [ ] Rotting Oranges

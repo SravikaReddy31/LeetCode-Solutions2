@@ -42,7 +42,7 @@ Track your progress on the NeetCode 150 roadmap practice problems.
 - [ ] Generate Parentheses
 - [x] [Daily Temperatures](./Java/Medium/739. Daily Temperatures/)
 - [ ] Car Fleet
-- [x] [Largest Rectangle in Histogram](./Java/Hard/Largest Rectangle in Histogram/)
+- [x] [Largest Rectangle in Histogram](./Java/Hard/84. Largest Rectangle in Histogram/)
 
 ### 📂 Binary Search
 - [x] [Binary Search](./Java/Easy/704. Binary Search/)
