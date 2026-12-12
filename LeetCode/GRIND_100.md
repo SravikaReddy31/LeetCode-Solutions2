@@ -108,7 +108,7 @@ Track your progress on the Grind 100 coding interview preparation list.
 
 ### 📂 Stack & Heap
 - [ ] Min Stack
-- [x] [Daily Temperatures](./Java/Medium/Daily Temperatures/)
+- [x] [Daily Temperatures](./Java/Medium/739. Daily Temperatures/)
 - [ ] Top K Frequent Elements
 - [ ] Find Median from Data Stream
 - [ ] Kth Largest Element in an Array
