@@ -3,7 +3,7 @@
 Track your progress on the Grind 100 coding interview preparation list.
 
 ## Progress
-- **Completed:** 11 / 100 (11.0%)
+- **Completed:** 12 / 100 (12.0%)
 
 ---
 
@@ -108,7 +108,7 @@ Track your progress on the Grind 100 coding interview preparation list.
 
 ### 📂 Stack & Heap
 - [ ] Min Stack
-- [ ] Daily Temperatures
+- [x] [Daily Temperatures](./Java/Medium/Daily Temperatures/)
 - [ ] Top K Frequent Elements
 - [ ] Find Median from Data Stream
 - [ ] Kth Largest Element in an Array
