@@ -1,6 +1,7 @@
 class Solution {
     public List<Integer> findAnagrams(String s, String p) {
         List<Integer> al = new ArrayList<>();
+        if()
         int[] freq = new int[26];
         int[] s_freq = new int[26];
         for(int i=0;i<p.length();i++) {

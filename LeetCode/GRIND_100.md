@@ -27,7 +27,7 @@ Track your progress on the Grind 100 coding interview preparation list.
 - [x] [Subarray Sum Equals K](./Java/Medium/560. Subarray Sum Equals K/)
 - [ ] Sliding Window Maximum
 - [x] [Longest Substring Without Repeating Characters](./Java/Medium/3. Longest Substring Without Repeating Characters/)
-- [x] [Find All Anagrams in a String](./Java/Medium/438. Find All Anagrams in a String/)
+- [x] [Find All Anagrams in a String](./Java/Medium/Find All Anagrams in a String/)
 - [ ] Minimum Window Substring
 
 ### 📂 Hash Map & String
