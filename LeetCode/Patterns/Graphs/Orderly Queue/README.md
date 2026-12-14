@@ -1,6 +1,6 @@
 # 📝 Orderly Queue (LeetCode)
 
-🔗 [Problem Link](https://leetcode.com/problems/orderly-queue)
+🔗 [Problem Link](https://leetcode.com/problems/orderly-queue/)
 
 ![Difficulty](https://img.shields.io/badge/Difficulty-Hard-red) ![Language](https://img.shields.io/badge/Language-Java-blue)
 
