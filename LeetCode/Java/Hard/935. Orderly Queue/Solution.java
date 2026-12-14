@@ -7,11 +7,11 @@ class Solution {
         }
         String ans = s;
         int n = s.length();
-        s = s+s;
         int i=1;
+        s = s+s;
         while(i<n) {
             String s2 = s.substring(i, i+n);
-            int cmp = s.compareTo(s2);
+            int cmp = ans.compareTo(s2);
             if(cmp>0) {
                 ans = s2;
             }

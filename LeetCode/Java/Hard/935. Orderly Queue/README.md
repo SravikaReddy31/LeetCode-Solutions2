@@ -8,8 +8,8 @@
 Math, String, Sorting, Lexicographically Minimal String Rotation
 
 ### 🚀 Performance
-- **Runtime:** N/A
-- **Memory:** N/A
+- **Runtime:** 3 ms
+- **Memory:** 44.2 MB
 
 ---
 
