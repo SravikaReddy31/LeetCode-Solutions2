@@ -8,7 +8,7 @@
 String, Tree, Depth-First Search, Breadth-First Search, Design, Binary Search Tree, Binary Tree
 
 ### 🚀 Performance
-- **Runtime:** 99 ms
+- **Runtime:** 10 ms
 - **Memory:** 47.7 MB
 
 ---
