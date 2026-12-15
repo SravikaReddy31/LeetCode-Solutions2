@@ -15,8 +15,20 @@
  */
 class Solution {
     int sum = 0;
-    public int rangeSumBST(TreeNode root, int low, int high) {
+    void find(TreeNode root, int low, int high) {
         if(root == null) {
+            return;
+        }
+        if(root.val >= low && root.val <= high) {
+            sum += root.val;
+        }
+        find(root.left, low, high);
+        find(root.right, low, high);
+    }
+    public int rangeSumBST(TreeNode root, int low, int high) {
+        find(root, low, high);
+        return sum;
+        /* if(root == null) {
             return 0;
         }
         if(root.val >= low && root.val <= high) {
@@ -24,6 +36,6 @@ class Solution {
         }
         rangeSumBST(root.left, low, high);
         rangeSumBST(root.right, low, high);
-        return sum;
+        return sum; */
     }
 }
