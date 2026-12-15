@@ -77,7 +77,7 @@ Track your progress on the Striver's SDE Sheet top interview problems.
 - [ ] Binary Tree Postorder Traversal
 - [ ] Binary Tree Level Order Traversal
 - [ ] Maximum Depth of Binary Tree
-- [x] [Diameter of Binary Tree](./Java/Easy/Diameter of Binary Tree/)
+- [x] [Diameter of Binary Tree](./Java/Easy/543. Diameter of Binary Tree/)
 - [ ] Balanced Binary Tree
 - [ ] Lowest Common Ancestor of a Binary Tree
 - [ ] Same Tree

@@ -69,7 +69,7 @@ Track your progress on the NeetCode 150 roadmap practice problems.
 ### 📂 Trees
 - [ ] Invert Binary Tree
 - [ ] Maximum Depth of Binary Tree
-- [x] [Diameter of Binary Tree](./Java/Easy/Diameter of Binary Tree/)
+- [x] [Diameter of Binary Tree](./Java/Easy/543. Diameter of Binary Tree/)
 - [ ] Balanced Binary Tree
 - [ ] Same Tree
 - [ ] Subtree of Another Tree
