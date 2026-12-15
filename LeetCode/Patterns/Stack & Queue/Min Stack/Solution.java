@@ -13,7 +13,7 @@ class MinStack {
     } 
     
     public void pop() {
-            if(min.peek() == main.peek()) {
+            if(min.peek()main.peek()) {
                 min.pop();
                 main.pop();
             }

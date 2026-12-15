@@ -37,7 +37,7 @@ Track your progress on the NeetCode 150 roadmap practice problems.
 
 ### 📂 Stack
 - [ ] Valid Parentheses
-- [x] [Min Stack](./Java/Medium/155. Min Stack/)
+- [x] [Min Stack](./Java/Medium/Min Stack/)
 - [ ] Evaluate Reverse Polish Notation
 - [ ] Generate Parentheses
 - [x] [Daily Temperatures](./Java/Medium/739. Daily Temperatures/)
