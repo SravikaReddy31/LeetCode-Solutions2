@@ -13,10 +13,9 @@ class MinStack {
     } 
     
     public void pop() {
-            if(min.peek().equals(main.peek())) {
-                min.pop();
-                main.pop();
-            }
+        if(min.peek().equals(main.peek()))
+        min.pop();
+        main.pop();
     }
     
     public int top() {
