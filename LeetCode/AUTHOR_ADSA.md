@@ -87,7 +87,7 @@ Track your progress on the Curated 100hrs Advanced DSA interview preparation lis
 - [ ] Basic Calculator
 - [ ] Basic Calculator II
 - [ ] Clumsy Factorial
-- [x] [Decode String](./Java/Medium/Decode String/)
+- [x] [Decode String](./Java/Medium/394. Decode String/)
 - [ ] Decode String at Index
 - [ ] Number of Atoms
 

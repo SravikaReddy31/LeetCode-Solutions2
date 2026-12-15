@@ -34,7 +34,7 @@ Track your progress on the Grind 100 coding interview preparation list.
 - [ ] Group Anagrams
 - [ ] Longest Consecutive Sequence
 - [ ] Valid Parentheses
-- [x] [Decode String](./Java/Medium/Decode String/)
+- [x] [Decode String](./Java/Medium/394. Decode String/)
 - [x] [Valid Palindrome](./Java/Easy/125. Valid Palindrome/)
 - [x] [Longest Palindromic Substring](./Java/Medium/5. Longest Palindromic Substring/)
 - [x] [Palindromic Substrings](./Java/Medium/647. Palindromic Substrings/)
