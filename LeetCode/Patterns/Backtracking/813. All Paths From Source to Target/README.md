@@ -8,8 +8,8 @@
 Backtracking, Depth-First Search, Breadth-First Search, Graph Theory, Directed Acyclic Graph
 
 ### 🚀 Performance
-- **Runtime:** 3 ms
-- **Memory:** 47.4 MB
+- **Runtime:** N/A
+- **Memory:** N/A
 
 ---
 
