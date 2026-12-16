@@ -27,10 +27,10 @@ class Solution {
         for(int i=0;i<n;i++) {
             adj.add(new ArrayList<>());
         }
-        vis = new boolean[adj.size()];
-        for(int i=0;i<gaph.length;i++) {
-            for(int j=0;j<graph[i].length;j++) {
-                adj.get(i).add(graph[i][j]);
+        vis = new boolean[n];
+        for(int i=0; i<n; i++) {
+            for(int j : graph[i]) {
+                adj.get(i).add(j);
             }
         }
         dfs(source, adj, destination, al);
