@@ -30,7 +30,7 @@ class Solution {
                 for(int d_arr[] : dir) {
                     int new_i = curr[0]+d_arr[0];
                     int new_j = curr[1]+d_arr[1];
-                    if(new_i >= 0 && new_i < grid.length 
+                    if(new_i >= 0 && new_i <  
                         && new_j >= 0 && new_j < grid.length
                         && grid[new_i][new_j] == 1) {
                             grid[new_i][new_j] = 2;
