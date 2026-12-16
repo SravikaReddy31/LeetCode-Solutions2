@@ -3,7 +3,7 @@
 Track your progress on the Grind 100 coding interview preparation list.
 
 ## Progress
-- **Completed:** 21 / 100 (21.0%)
+- **Completed:** 22 / 100 (22.0%)
 
 ---
 
@@ -12,7 +12,7 @@ Track your progress on the Grind 100 coding interview preparation list.
 ### 📂 Array & Two Pointers
 - [x] [Two Sum](./Java/Easy/1. Two Sum/)
 - [ ] 3Sum
-- [ ] Container With Most Water
+- [x] [Container With Most Water](./Java/Medium/Container With Most Water/)
 - [x] [Move Zeroes](./Java/Easy/283. Move Zeroes/)
 - [ ] Sort Colors
 - [x] [Product of Array Except Self](./Java/Medium/238. Product of Array Except Self/)
