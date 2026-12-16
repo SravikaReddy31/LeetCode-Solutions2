@@ -19,7 +19,7 @@ Track your progress on the Grind 75 coding interview preparation list.
 - [ ] Find Minimum in Rotated Sorted Array
 - [ ] Search in Rotated Sorted Array
 - [ ] 3Sum
-- [x] [Container With Most Water](./Java/Medium/Container With Most Water/)
+- [x] [Container With Most Water](./Java/Medium/11. Container With Most Water/)
 
 ### 📂 Binary
 - [x] [Sum of Two Integers](./Java/Medium/371. Sum of Two Integers/)

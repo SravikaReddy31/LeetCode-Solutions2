@@ -127,7 +127,7 @@ Track your progress on the Curated 100hrs DSA core interview preparation list.
 - [ ] Gas Station
 
 ### 📂 MODULE  3.9: ADVANCED ARRAY QUESTIONS Co
-- [x] [Container With Most Water](./Java/Medium/Container With Most Water/)
+- [x] [Container With Most Water](./Java/Medium/11. Container With Most Water/)
 - [ ] 3Sum
 - [ ] Kth Largest Element in an Array
 - [ ] Find the Duplicate Number
