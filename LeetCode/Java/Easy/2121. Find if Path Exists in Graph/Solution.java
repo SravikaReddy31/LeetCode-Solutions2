@@ -1,8 +1,7 @@
-
 class Solution {
     boolean[] vis;
     boolean ans = false;
-    void dfs(int node, ArrayList<ArrayList<Integer>> al, int dest) {
+    void dfs(int node, ArrayList<ArrayList<Integer>> adj, int dest) {
         if(vis[node]) {
             return;
         }
@@ -14,25 +13,25 @@ class Solution {
             return;
         }
         vis[node] = true;
-        for(int i : al.get(node)) {
-            if(!vis[i]) {
-                dfs(i, al, dest);
+        for(int x : adj.get(node)) {
+            if(!vis[x]) {
+                dfs(x, adj, dest);
             }
         }
     }
     public boolean validPath(int n, int[][] edges, int source, int destination) {
-        ArrayList<ArrayList<Integer>> adj = new ArrayList<>();
-        for(int i = 0; i < n; i++) {
-            adj.add(new ArrayList<>());
-        }
+        ArrayList<ArrayList<Integer>> al = new ArrayList<>();
         vis = new boolean[n];
+        for(int i=0;i<n;i++) {
+            al.add(new ArrayList<>());
+        }
         for(int arr[] : edges) {
             int u = arr[0];
             int v = arr[1];
-            adj.get(u).add(v);
-            adj.get(v).add(u);
+            al.get(u).add(v);
+            al.get(v).add(u);
         }
-        dfs(source, adj, destination);
+        dfs(source, al, destination);
         return ans;
     }
 }
