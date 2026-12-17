@@ -8,7 +8,7 @@
 Array, Queue, Simulation
 
 ### 🚀 Performance
-- **Runtime:** 94 ms
+- **Runtime:** 12 ms
 - **Memory:** 46 MB
 
 ---
