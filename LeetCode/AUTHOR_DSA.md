@@ -129,7 +129,7 @@ Track your progress on the Curated 100hrs DSA core interview preparation list.
 ### 📂 MODULE  3.9: ADVANCED ARRAY QUESTIONS Co
 - [x] [Container With Most Water](./Java/Medium/11. Container With Most Water/)
 - [ ] 3Sum
-- [x] [Kth Largest Element in an Array](./Java/Medium/Kth Largest Element in an Array/)
+- [x] [Kth Largest Element in an Array](./Java/Medium/215. Kth Largest Element in an Array/)
 - [ ] Find the Duplicate Number
 - [ ] Next Greater Element I
 - [ ] Three Elements to Maximize Expression

@@ -111,7 +111,7 @@ Track your progress on the Grind 100 coding interview preparation list.
 - [x] [Daily Temperatures](./Java/Medium/739. Daily Temperatures/)
 - [x] [Top K Frequent Elements](./Java/Medium/347. Top K Frequent Elements/)
 - [ ] Find Median from Data Stream
-- [x] [Kth Largest Element in an Array](./Java/Medium/Kth Largest Element in an Array/)
+- [x] [Kth Largest Element in an Array](./Java/Medium/215. Kth Largest Element in an Array/)
 - [ ] Task Scheduler
 
 ---
