@@ -66,7 +66,7 @@ Track your progress on the Striver's SDE Sheet top interview problems.
 - [ ] Next Greater Element I
 - [ ] Next Greater Element II
 - [x] [Largest Rectangle in Histogram](./Java/Hard/84. Largest Rectangle in Histogram/)
-- [x] [Sliding Window Maximum](./Java/Hard/239. Sliding Window Maximum/)
+- [x] [Sliding Window Maximum](./Java/Hard/Sliding Window Maximum/)
 - [x] [Min Stack](./Java/Medium/155. Min Stack/)
 - [x] [Rotting Oranges](./Java/Medium/1036. Rotting Oranges/)
 - [x] [Daily Temperatures](./Java/Medium/739. Daily Temperatures/)
