@@ -10,7 +10,7 @@ class Solution {
                 count++;
                 i++;
                 j++;
-            }
+            } els
             j++;
         }
         return count;
