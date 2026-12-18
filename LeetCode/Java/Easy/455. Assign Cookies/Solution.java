@@ -11,7 +11,6 @@ class Solution {
                 i++;
                 j++;
             }
-            i++;
             j++;
         }
         return count;
