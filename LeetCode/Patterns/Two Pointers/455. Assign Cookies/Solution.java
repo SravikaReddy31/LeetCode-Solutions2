@@ -3,13 +3,16 @@ class Solution {
         Arrays.sort(g);
         Arrays.sort(s);
         int count = 0;
-        for(int i=0;i<g.length;i++) {
-            for(int j=0;j<s.length;j++) {
-                if(g[i] == s[j]) {
-                    count++;
-                    break;
-                }
+        int i=0;
+        int j=0;
+        while(i<g.length && j<s.length) {
+            if(g[i] == s[j]) {
+                count++;
+                i++;
+                j++;
             }
+            i++;
+            j++;
         }
         return count;
     }
