@@ -6,12 +6,12 @@ class Solution {
         int i=0;
         int j=0;
         while(i<g.length && j<s.length) {
-            if(g[i] >= s[j]) {
+            if(g[i] <= s[j]) {
                 count++;
                 i++;
                 j++;
             } else {
-                j++;
+             j++;
             }
         }
         return count;
