@@ -1,10 +1,10 @@
 class Solution {
     int[] parent;
     public int find(int x) {
-        if(x == parent[x]) {
-            return x;
+        if(x != parent[x]) {
+            parent[x] = find(parent[x]);
         }
-        return find(parent[x]);
+        return parent[x];
     }
     public void unionSet(int x, int y) {
         int rootx = find(x);
@@ -14,8 +14,9 @@ class Solution {
         }
     }
     public int[] findRedundantConnection(int[][] edges) {
-        parent = new int[edges.length+1];
-        for(int i = 1; i < parent.length; i++) {
+        int ans = -1;
+        parent = new int[edges.length + 1];
+        for(int i = 1; i <= edges.length; i++) {
             parent[i] = i;
         }
         for(int i = 0; i < edges.length; i++) {
@@ -24,10 +25,11 @@ class Solution {
             int rootx = find(u);
             int rooty = find(v);
             if(rootx == rooty) {
-                return edges[i];
+                ans = i;
+                break;
             }
             unionSet(u, v);
         }
-        return new int[0];
+        return edges[ans];
     }
 }
