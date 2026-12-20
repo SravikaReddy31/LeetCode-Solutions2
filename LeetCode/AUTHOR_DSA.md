@@ -97,7 +97,7 @@ Track your progress on the Curated 100hrs DSA core interview preparation list.
 
 ### 📂 MODULE  3.5: SORTINGBASED THINKING Sort
 - [ ] Sort Colors
-- [x] [Sort Array by Parity](./Java/Easy/Sort Array By Parity/)
+- [x] [Sort Array by Parity](./Java/Easy/941. Sort Array By Parity/)
 - [x] [Squares of a Sorted Array](./Java/Easy/1019. Squares of a Sorted Array/)
 - [x] [Third Maximum Number](./Java/Easy/414. Third Maximum Number/)
 - [ ] Maximum Product of Three Numbers
