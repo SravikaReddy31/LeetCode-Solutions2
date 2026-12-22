@@ -16,12 +16,16 @@ class Solution {
             arr.add(temp.val);
             temp = temp.next;
         }
-        if(arr.s)
+        if(arr.size() == 1) {
+            return true;
+        }
         int i=0;
         int j = arr.size()-1;
         while(i<j) {
             if(arr.get(i) == arr.get(j)) {
                 return true;
+                i++;
+                
             }
             i++;
             j--;
