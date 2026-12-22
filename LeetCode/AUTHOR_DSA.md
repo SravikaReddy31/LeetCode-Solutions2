@@ -301,7 +301,7 @@ Track your progress on the Curated 100hrs DSA core interview preparation list.
 - [x] [Decode String](./Java/Medium/394. Decode String/)
 - [ ] 132 Pattern
 - [ ] Next Greater Element I
-- [x] [Next Greater Element II](./Java/Medium/Next Greater Element II/)
+- [x] [Next Greater Element II](./Java/Medium/503. Next Greater Element II/)
 - [ ] Design Browser History
 - [ ] Clumsy Factorial
 

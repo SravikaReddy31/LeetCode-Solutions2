@@ -93,7 +93,7 @@ Track your progress on the Curated 100hrs Advanced DSA interview preparation lis
 
 ### 📂 Module  2.5: Monotonic Stack & Next Elem
 - [ ] Next Greater Element I
-- [x] [Next Greater Element II](./Java/Medium/Next Greater Element II/)
+- [x] [Next Greater Element II](./Java/Medium/503. Next Greater Element II/)
 - [x] [Daily Temperatures](./Java/Medium/739. Daily Temperatures/)
 - [x] [Final Prices With a Special Discount in a Shop](./Java/Easy/1570. Final Prices With a Special Discount in a Shop/)
 - [ ] 132 Pattern
