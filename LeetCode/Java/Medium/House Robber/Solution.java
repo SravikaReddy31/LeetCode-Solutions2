@@ -1,4 +1,5 @@
 class Solution {
+    int[]
     int find(int[] nums, int idx) {
         if(idx >= nums.length) {
             return 0;
