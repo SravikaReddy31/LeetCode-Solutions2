@@ -3,7 +3,7 @@
 Track your progress on the NeetCode 150 roadmap practice problems.
 
 ## Progress
-- **Completed:** 47 / 150 (31.3%)
+- **Completed:** 48 / 150 (32.0%)
 
 ---
 
@@ -91,7 +91,7 @@ Track your progress on the NeetCode 150 roadmap practice problems.
 ### 📂 Heap / Priority Queue
 - [ ] Kth Largest Element in a Stream
 - [x] [Last Stone Weight](./Java/Easy/1127. Last Stone Weight/)
-- [ ] K Closest Points to Origin
+- [x] [K Closest Points to Origin](./Java/Medium/K Closest Points to Origin/)
 - [x] [Kth Largest Element in an Array](./Java/Medium/215. Kth Largest Element in an Array/)
 - [ ] Task Scheduler
 - [ ] Design Twitter
