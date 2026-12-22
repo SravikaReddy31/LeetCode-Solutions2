@@ -16,6 +16,7 @@ class Solution {
             arr.add(temp.val);
             temp = temp.next;
         }
+        if(arr.s)
         int i=0;
         int j = arr.size()-1;
         while(i<j) {
