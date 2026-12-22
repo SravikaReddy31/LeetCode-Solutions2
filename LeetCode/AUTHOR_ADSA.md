@@ -3,7 +3,7 @@
 Track your progress on the Curated 100hrs Advanced DSA interview preparation list.
 
 ## Progress
-- **Completed:** 12 / 65 (18.5%)
+- **Completed:** 13 / 65 (20.0%)
 
 ---
 
@@ -77,7 +77,7 @@ Track your progress on the Curated 100hrs Advanced DSA interview preparation lis
 
 ### 📂 Module  2.3: String Reduction & Transfor
 - [ ] Make The String Great
-- [ ] Remove All Adjacent Duplicates In String
+- [x] [Remove All Adjacent Duplicates In String](./Java/Easy/Remove All Adjacent Duplicates In String/)
 - [ ] Remove All Adjacent Duplicates in String II
 - [ ] Remove All Occurrences of a Substring
 - [ ] Reverse Substrings Between Each Pair of Parentheses
