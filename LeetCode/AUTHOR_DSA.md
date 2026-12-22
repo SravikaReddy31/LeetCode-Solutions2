@@ -277,7 +277,7 @@ Track your progress on the Curated 100hrs DSA core interview preparation list.
 - [x] [Reverse Linked List](./Java/Easy/206. Reverse Linked List/)
 - [ ] Linked List Cycle
 - [ ] Linked List Cycle II
-- [x] [Palindrome Linked List](./Java/Easy/Palindrome Linked List/)
+- [x] [Palindrome Linked List](./Java/Easy/234. Palindrome Linked List/)
 - [x] [Remove Nth Node From End of List](./Java/Medium/19. Remove Nth Node From End of List/)
 - [ ] Delete Node in a Linked List
 - [x] [Delete the Middle Node of a Linked List](./Java/Medium/2216. Delete the Middle Node of a Linked List/)
