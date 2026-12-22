@@ -10,29 +10,28 @@
  */
 class Solution {
     public ListNode swapPairs(ListNode head) {
-        if(head == null) {
+        if (head == null) {
             return null;
         }
-        ArrayList<Integer> arr = new ArrayList<>();
+
+        ArrayList<ListNode> arr = new ArrayList<>();
         ListNode temp = head;
-        while(temp != null) {
-            arr.add(temp.val);
+
+        while (temp != null) {
+            arr.add(temp);
             temp = temp.next;
         }
-        int i=0, j=i+1;
-        while(i<arr.size() && j<arr.size()) {
-            int t = arr.get(i);
-            arr.set(i, arr.get(j));
-            arr.set(j, t);
-            i+=2;
-            j+=2;
+
+        for (int i = 0; i < arr.size() - 1; i += 2) {
+            Collections.swap(arr, i, i + 1);
         }
-        ListNode dummy = new ListNode(0);
-        ListNode curr = dummy;
-        for(int num : arr) {
-            curr.next = new ListNode(num);
-            curr = curr.next;
+
+        for (int i = 0; i < arr.size() - 1; i++) {
+            arr.get(i).next = arr.get(i + 1);
         }
-        return dummy.next;
+
+        arr.get(arr.size() - 1).next = null;
+
+        return arr.get(0);
     }
 }
