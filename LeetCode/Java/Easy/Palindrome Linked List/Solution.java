@@ -25,7 +25,7 @@ class Solution {
             if(arr.get(i) == arr.get(j)) {
                 return true;
                 i++;
-                
+                j--;
             }
             i++;
             j--;
