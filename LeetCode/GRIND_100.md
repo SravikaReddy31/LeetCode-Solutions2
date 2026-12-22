@@ -98,7 +98,7 @@ Track your progress on the Grind 100 coding interview preparation list.
 - [ ] Edit Distance
 - [x] [Unique Paths](./Java/Medium/62. Unique Paths/)
 - [ ] Minimum Path Sum
-- [x] [Target Sum](./Java/Medium/Target Sum/)
+- [x] [Target Sum](./Java/Medium/494. Target Sum/)
 - [ ] Unique Binary Search Trees
 - [ ] Best Time to Buy and Sell Stock
 - [ ] Best Time to Buy and Sell Stock with Cooldown
