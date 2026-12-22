@@ -3,7 +3,7 @@
 Track your progress on the NeetCode 150 roadmap practice problems.
 
 ## Progress
-- **Completed:** 42 / 150 (28.0%)
+- **Completed:** 43 / 150 (28.7%)
 
 ---
 
@@ -138,7 +138,7 @@ Track your progress on the NeetCode 150 roadmap practice problems.
 - [ ] Partition Equal Subset Sum
 
 ### 📂 2-D Dynamic Programming
-- [ ] Unique Paths
+- [x] [Unique Paths](./Java/Medium/Unique Paths/)
 - [ ] Longest Common Subsequence
 - [ ] Best Time to Buy and Sell Stock with Cooldown
 - [ ] Coin Change II
