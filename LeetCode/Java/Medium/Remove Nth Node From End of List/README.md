@@ -5,7 +5,7 @@
 ![Difficulty](https://img.shields.io/badge/Difficulty-Medium-orange) ![Language](https://img.shields.io/badge/Language-Java-blue)
 
 ### 💡 Tags
-Linked List, Two Pointers
+No tags found
 
 ### 🚀 Performance
 - **Runtime:** N/A
