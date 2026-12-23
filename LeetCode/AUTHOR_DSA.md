@@ -3,7 +3,7 @@
 Track your progress on the Curated 100hrs DSA core interview preparation list.
 
 ## Progress
-- **Completed:** 53 / 238 (22.3%)
+- **Completed:** 54 / 238 (22.7%)
 
 ---
 
@@ -123,7 +123,7 @@ Track your progress on the Curated 100hrs DSA core interview preparation list.
 - [x] [Rotate Array](./Java/Medium/189. Rotate Array/)
 - [ ] Lemonade Change
 - [x] [Time Needed to Buy Tickets](./Java/Easy/2195. Time Needed to Buy Tickets/)
-- [ ] Boats to Save People
+- [x] [Boats to Save People](./Java/Medium/Boats to Save People/)
 - [ ] Gas Station
 
 ### 📂 MODULE  3.9: ADVANCED ARRAY QUESTIONS Co
