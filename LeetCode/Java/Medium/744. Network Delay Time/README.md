@@ -8,7 +8,7 @@
 Depth-First Search, Breadth-First Search, Graph Theory, Heap (Priority Queue), Shortest Path, Dijkstra's Algorithm
 
 ### 🚀 Performance
-- **Runtime:** 129 ms
+- **Runtime:** 10 ms
 - **Memory:** 48.4 MB
 
 ---
