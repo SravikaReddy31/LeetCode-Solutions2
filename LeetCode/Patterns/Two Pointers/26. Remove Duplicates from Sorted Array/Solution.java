@@ -1,10 +1,10 @@
 class Solution {
-    public int removeDuplicates(int[] nums) {
+    public int removeDuplicates(int[] arr) {
         int i=0;
-        for(int j=i+1;j<nums.length;j++) {
-            if(nums[j] != nums[i]) {
+        for(int j=1;j<arr.length;j++) {
+            if(arr[j] != arr[i]) {
                 i++;
-                nums[i] = nums[j];
+                arr[i] = arr[j];
             }
         }
         return i+1;
