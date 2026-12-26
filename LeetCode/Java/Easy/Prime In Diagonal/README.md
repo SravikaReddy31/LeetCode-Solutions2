@@ -1,6 +1,6 @@
 # 📝 Prime In Diagonal (LeetCode)
 
-🔗 [Problem Link](https://leetcode.com/problems/prime-in-diagonal/?envType=problem-list-v2&envId=math)
+🔗 [Problem Link](https://leetcode.com/problems/prime-in-diagonal)
 
 ![Difficulty](https://img.shields.io/badge/Difficulty-Easy-brightgreen) ![Language](https://img.shields.io/badge/Language-Java-blue)
 
