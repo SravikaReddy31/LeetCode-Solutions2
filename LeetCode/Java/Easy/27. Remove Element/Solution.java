@@ -1,9 +1,9 @@
 class Solution {
-    public int removeElement(int[] nums, int val) {
+    public int removeElement(int[] arr, int val) {
         int i=0;
-        for(int j=0;j<nums.length;j++) {
-            if(nums[j] != val) {
-                nums[i] = nums[j];
+        for(int j=0;j<arr.length;j++) {
+            if(arr[j] != val) {
+                arr[i] = arr[j];
                 i++;
             }
         }
