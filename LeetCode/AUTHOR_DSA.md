@@ -3,14 +3,14 @@
 Track your progress on the Curated 100hrs DSA core interview preparation list.
 
 ## Progress
-- **Completed:** 62 / 238 (26.1%)
+- **Completed:** 63 / 238 (26.5%)
 
 ---
 
 ## Checklist
 
 ### 📂 MODULE  2.1: DIGIT BASICS & NUMBER FORMA
-- [ ] Subtract the Product and Sum of Digits of an Integer
+- [x] [Subtract the Product and Sum of Digits of an Integer](./Java/Easy/1406. Subtract the Product and Sum of Digits of an Integer/)
 - [x] [Count the Digits That Divide a Number](./Java/Easy/Count the Digits That Divide a Number/)
 - [ ] Reverse Integer
 - [x] [Palindrome Number](./Java/Easy/9. Palindrome Number/)
