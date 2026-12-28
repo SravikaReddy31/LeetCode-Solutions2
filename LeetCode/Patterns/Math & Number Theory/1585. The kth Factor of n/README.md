@@ -8,8 +8,8 @@
 Math, Number Theory, Prime Factorization
 
 ### 🚀 Performance
-- **Runtime:** N/A
-- **Memory:** N/A
+- **Runtime:** 2 ms
+- **Memory:** 41.5 MB
 
 ---
 
