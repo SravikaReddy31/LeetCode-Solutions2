@@ -3,7 +3,7 @@
 Track your progress on the Curated 100hrs DSA core interview preparation list.
 
 ## Progress
-- **Completed:** 60 / 238 (25.2%)
+- **Completed:** 61 / 238 (25.6%)
 
 ---
 
@@ -46,7 +46,7 @@ Track your progress on the Curated 100hrs DSA core interview preparation list.
 - [ ] Count Odd Numbers in an Interval Range
 
 ### 📂 MODULE  2.7: SERIES, FACTORIAL & NUMBER
-- [ ] Factorial Trailing Zeroes
+- [x] [Factorial Trailing Zeroes](./Java/Medium/172. Factorial Trailing Zeroes/)
 - [x] [Nim Game](./Java/Easy/292. Nim Game/)
 - [ ] Fibonacci Number
 - [ ] N-th Tribonacci Number
