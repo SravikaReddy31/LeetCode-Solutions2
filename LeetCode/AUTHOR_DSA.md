@@ -23,7 +23,7 @@ Track your progress on the Curated 100hrs DSA core interview preparation list.
 - [x] [Happy Number](./Java/Easy/202. Happy Number/)
 
 ### 📂 MODULE  2.3: FACTORS, DIVISORS & PERFECT
-- [x] [Three Divisors](./Java/Easy/Three Divisors/)
+- [x] [Three Divisors](./Java/Easy/2083. Three Divisors/)
 - [x] [Perfect Number](./Java/Easy/507. Perfect Number/)
 - [ ] Divisor Game
 - [ ] Find the Winning Player in Coin Game
