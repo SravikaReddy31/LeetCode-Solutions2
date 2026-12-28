@@ -29,7 +29,7 @@ Track your progress on the Curated 100hrs DSA core interview preparation list.
 - [ ] Find the Winning Player in Coin Game
 
 ### 📂 MODULE  2.4: PRIME NUMBERS & RANGE MATH
-- [x] [Count Primes](./Java/Medium/204. Count Primes/)
+- [x] [Count Primes](./Java/Medium/Count Primes/)
 - [ ] Super Palindromes
 - [ ] Count Numbers with Unique Digits
 - [x] [Ugly Number](./Java/Easy/263. Ugly Number/)
