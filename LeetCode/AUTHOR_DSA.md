@@ -3,7 +3,7 @@
 Track your progress on the Curated 100hrs DSA core interview preparation list.
 
 ## Progress
-- **Completed:** 61 / 238 (25.6%)
+- **Completed:** 62 / 238 (26.1%)
 
 ---
 
@@ -25,7 +25,7 @@ Track your progress on the Curated 100hrs DSA core interview preparation list.
 ### 📂 MODULE  2.3: FACTORS, DIVISORS & PERFECT
 - [x] [Three Divisors](./Java/Easy/2083. Three Divisors/)
 - [x] [Perfect Number](./Java/Easy/507. Perfect Number/)
-- [ ] Divisor Game
+- [x] [Divisor Game](./Java/Easy/1086. Divisor Game/)
 - [ ] Find the Winning Player in Coin Game
 
 ### 📂 MODULE  2.4: PRIME NUMBERS & RANGE MATH
