@@ -4,14 +4,13 @@ class Solution {
         for(int i=1;i<=n;i++) {
             if(n % i == 0) {
                 al.add(i);
+                if( i != n/i) {
+                    al.add(n / i);
+                }
             }
         }
         Collections.sort(al);
-        for(int i=0;i<al.size();i++) {
-            if(i == k-1) {
-                return al.get(i);
-            }
-        }
-        return -1;
+        if(al.size() < k) return -1;
+        return al.get(k-1);
     }
 }
