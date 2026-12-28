@@ -3,7 +3,7 @@
 Track your progress on the Curated 100hrs DSA core interview preparation list.
 
 ## Progress
-- **Completed:** 63 / 238 (26.5%)
+- **Completed:** 64 / 238 (26.9%)
 
 ---
 
@@ -43,7 +43,7 @@ Track your progress on the Curated 100hrs DSA core interview preparation list.
 
 ### 📂 MODULE  2.6: GCD, LCM & EUCLIDEAN ALGORI
 - [ ] Water and Jug Problem
-- [ ] Count Odd Numbers in an Interval Range
+- [x] [Count Odd Numbers in an Interval Range](./Java/Easy/1630. Count Odd Numbers in an Interval Range/)
 
 ### 📂 MODULE  2.7: SERIES, FACTORIAL & NUMBER
 - [x] [Factorial Trailing Zeroes](./Java/Medium/172. Factorial Trailing Zeroes/)
