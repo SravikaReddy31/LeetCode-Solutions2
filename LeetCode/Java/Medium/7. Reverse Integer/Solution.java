@@ -13,9 +13,6 @@ class Solution {
             rev = rev * 10 + rem;
             x /= 10;
         }
-        if(temp < 0) {
-            return -(-rev);
-        }
         return rev;
     }
 }
