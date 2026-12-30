@@ -3,7 +3,7 @@
 Track your progress on the Curated 100hrs DSA core interview preparation list.
 
 ## Progress
-- **Completed:** 66 / 238 (27.7%)
+- **Completed:** 67 / 238 (28.2%)
 
 ---
 
@@ -273,7 +273,7 @@ Track your progress on the Curated 100hrs DSA core interview preparation list.
 - [x] [Number of Islands](./Java/Medium/200. Number of Islands/)
 
 ### 📂 PART  1: LINKED LISTS Topics Covered: 1.
-- [ ] Middle of the Linked List
+- [x] [Middle of the Linked List](./Java/Easy/Middle of the Linked List/)
 - [x] [Reverse Linked List](./Java/Easy/206. Reverse Linked List/)
 - [ ] Linked List Cycle
 - [x] [Linked List Cycle II](./Java/Medium/142. Linked List Cycle II/)
