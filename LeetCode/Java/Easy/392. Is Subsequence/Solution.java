@@ -1,13 +1,13 @@
 class Solution {
     public boolean isSubsequence(String s, String t) {
-        int count = 0;
+        StringBuilder sb = new StringBuilder();
         for(int i=0;i<s.length();i++) {
             for(int j=0;j<t.length();j++) {
                 if(s.charAt(i) == t.charAt(j)) {
-                    count++;
+                    sb.append(t.charAt(j));
                 }
             }
         }
-        return count == s.length();
+        return s.equals(sb.toString());
     }
 }
