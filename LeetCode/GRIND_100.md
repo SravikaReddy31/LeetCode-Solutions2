@@ -11,7 +11,7 @@ Track your progress on the Grind 100 coding interview preparation list.
 
 ### 📂 Array & Two Pointers
 - [x] [Two Sum](./Java/Easy/1. Two Sum/)
-- [x] [3Sum](./Java/Medium/3Sum/)
+- [x] [3Sum](./Java/Medium/15. 3Sum/)
 - [x] [Container With Most Water](./Java/Medium/11. Container With Most Water/)
 - [x] [Move Zeroes](./Java/Easy/283. Move Zeroes/)
 - [x] [Sort Colors](./Java/Medium/75. Sort Colors/)
