@@ -3,7 +3,7 @@
 Track your progress on the Grind 75 coding interview preparation list.
 
 ## Progress
-- **Completed:** 35 / 75 (46.7%)
+- **Completed:** 36 / 75 (48.0%)
 
 ---
 
@@ -18,7 +18,7 @@ Track your progress on the Grind 75 coding interview preparation list.
 - [x] [Maximum Product Subarray](./Java/Medium/152. Maximum Product Subarray/)
 - [x] [Find Minimum in Rotated Sorted Array](./Java/Medium/153. Find Minimum in Rotated Sorted Array/)
 - [ ] Search in Rotated Sorted Array
-- [ ] 3Sum
+- [x] [3Sum](./Java/Medium/3Sum/)
 - [x] [Container With Most Water](./Java/Medium/11. Container With Most Water/)
 
 ### 📂 Binary

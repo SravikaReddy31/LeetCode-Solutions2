@@ -3,7 +3,7 @@
 Track your progress on the Curated 100hrs DSA core interview preparation list.
 
 ## Progress
-- **Completed:** 68 / 238 (28.6%)
+- **Completed:** 70 / 238 (29.4%)
 
 ---
 
@@ -128,7 +128,7 @@ Track your progress on the Curated 100hrs DSA core interview preparation list.
 
 ### 📂 MODULE  3.9: ADVANCED ARRAY QUESTIONS Co
 - [x] [Container With Most Water](./Java/Medium/11. Container With Most Water/)
-- [ ] 3Sum
+- [x] [3Sum](./Java/Medium/3Sum/)
 - [x] [Kth Largest Element in an Array](./Java/Medium/215. Kth Largest Element in an Array/)
 - [ ] Find the Duplicate Number
 - [ ] Next Greater Element I
@@ -154,7 +154,7 @@ Track your progress on the Curated 100hrs DSA core interview preparation list.
 - [x] [Subarray Sums Divisible by K](./Java/Medium/1016. Subarray Sums Divisible by K/)
 - [ ] Subsets
 - [x] [Two Sum](./Java/Easy/1. Two Sum/)
-- [ ] 3Sum
+- [x] [3Sum](./Java/Medium/3Sum/)
 - [ ] 4Sum
 - [x] [Subarray Sum Equals K](./Java/Medium/560. Subarray Sum Equals K/)
 - [ ] Subarray Product Less Than K
