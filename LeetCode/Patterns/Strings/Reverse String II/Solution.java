@@ -1,6 +1,6 @@
 class Solution {
     public String reverseStr(String s, int k) {
-        if(s.length() == 1 ||) {
+        if(s.length() == 1 || k > s.length()) {
             return s;
         }
         int i=0;
