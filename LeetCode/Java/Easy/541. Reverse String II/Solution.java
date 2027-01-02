@@ -1,26 +1,22 @@
 class Solution {
-    public String reverseStr(String s, int k) {
-        if(s.length() == 1) {
-            return s;
-        }
-        int i=0;
-        int j=k-1;
-        int len = 2*k;
-        char[] arr = s.toCharArray();
+    void reverse(char[] arr, int i, int j) {
         while(i<j) {
             char temp = arr[i];
             arr[i] = arr[j];
             arr[j] = temp;
-            if(s.length()-1 > len) {
-                i=len;
-                j=len+1;
-                char temp2 = arr[i];
-                arr[i] = arr[j];
-                arr[j] = temp2;
-            }
             i++;
             j--;
         }
+    }
+    public String reverseStr(String s, int k) {
+        char[] arr = s.toCharArray();
+        int n = arr.length;
+        for (int start = 0; start < n; start += 2 * k) {
+            int i = start;
+            int j = Math.min(start + k - 1, n - 1);
+            reverse(arr, i, j);
+        }
+
         return new String(arr);
     }
 }
