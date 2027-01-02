@@ -11,7 +11,7 @@ class Solution {
             char temp = arr[i];
             arr[i] = arr[j];
             arr[j] = temp;
-            if(s.length() > len) {
+            if(s.length()-1 > len) {
                 i=len;
                 j=len+1;
                 char temp2 = arr[i];
