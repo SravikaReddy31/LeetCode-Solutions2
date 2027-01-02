@@ -187,7 +187,7 @@ Track your progress on the Curated 100hrs DSA core interview preparation list.
 - [ ] License Key Formatting
 - [ ] Keyboard Row
 - [ ] Delete Columns to Make Sorted
-- [x] [Reverse String II](./Java/Easy/541. Reverse String II/)
+- [x] [Reverse String II](./Java/Easy/Reverse String II/)
 - [x] [Valid Palindrome](./Java/Easy/125. Valid Palindrome/)
 - [ ] Rotate String
 - [ ] First Palindromic String
