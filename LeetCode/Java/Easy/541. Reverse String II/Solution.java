@@ -1,5 +1,8 @@
 class Solution {
     public String reverseStr(String s, int k) {
+        if(s.length() == 1) {
+            return s;
+        }
         int i=0;
         int j=k-1;
         int len = 2*k;
