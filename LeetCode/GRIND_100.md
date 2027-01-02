@@ -3,7 +3,7 @@
 Track your progress on the Grind 100 coding interview preparation list.
 
 ## Progress
-- **Completed:** 41 / 100 (41.0%)
+- **Completed:** 42 / 100 (42.0%)
 
 ---
 
@@ -18,7 +18,7 @@ Track your progress on the Grind 100 coding interview preparation list.
 - [x] [Product of Array Except Self](./Java/Medium/238. Product of Array Except Self/)
 - [x] [Next Permutation](./Java/Medium/Next Permutation/)
 - [ ] Trapping Rain Water
-- [ ] Find the Duplicate Number
+- [x] [Find the Duplicate Number](./Java/Medium/Find the Duplicate Number/)
 - [ ] Majority Element
 - [ ] Find All Numbers Disappeared in an Array
 
