@@ -8,7 +8,7 @@
 Two Pointers, String, String Matching, Z Algorithm, Knuth–Morris–Pratt Algorithm, Boyer–Moore String-Search Algorithm
 
 ### 🚀 Performance
-- **Runtime:** 74 ms
+- **Runtime:** 0 ms
 - **Memory:** 42.6 MB
 
 ---
